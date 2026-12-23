@@ -1,10 +1,32 @@
-- 👋 Hi, I’m Muhammad Miftahus Surur
-- 👀 I’m interested in FrontEnd Developer
-- 🌱 I’m currently learning HTML, CSS, JavaScript, PHP, Phyton, SQL, UI & UX Designer
-- 💞️ I’m looking to collaborate on Github 
-- 📫 Reach me at Instagram: @muhammadmiftahs
+<div align="center">
 
-<!---
-muhammadmiftahs/muhammadmiftahs is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# Hi, I'm Surur 👋
+
+### I'm learning to build apps and games with AI.
+
+Indie developer from Indonesia · Creator of **Eter Studio**
+
+</div>
+
+---
+
+### 🤖 What I'm exploring
+
+I'm currently learning AI technology by making real things with it, from mobile apps to Roblox games. I bring the ideas, plan the features and test the results, with AI as my building partner.
+
+### 🚀 What I'm building with AI
+
+- 💰 **Kurso**: an offline-first personal finance app for Android
+- ☁️ **Sky Hop!**: a Roblox game where your jump grows every second
+- 🪁 **Cut a Kite!**: a Roblox game inspired by Indonesian kite fighting
+
+### 🛠️ Tools I work with
+
+**AI:** Claude Code · OpenCode
+
+
+### 🌱 Also learning
+
+PHP, Python, SQL and UI/UX design
+
+---
